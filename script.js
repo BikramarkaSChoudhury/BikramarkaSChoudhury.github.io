@@ -1,10 +1,10 @@
 /* PERSONALIZE HERE. Social URLs initially open the platform homepages.
    Replace them with your own profile URLs. Leave email/CV empty until ready.
    Use full https:// URLs for profiles. For the CV, add your PDF and set
-   cv: "assets/documents/Bikramarka-CV.pdf". All paths are relative for GitHub Pages. */
+   cv: "assets/documents/Bikramarka-S-Choudhury-CV.pdf". All paths are relative for GitHub Pages. */
 const portfolio = {
   introduction: "A space for my work, ideas, and everything in between.",
-  about: "Welcome. I’m Bikramarka, and this is my corner of the web.",
+  about: "Welcome. I’m Bikramarka S Choudhury, and this is my corner of the web.",
   aboutDetail: "Here you’ll find a place for my academic work, visual moments, and things I share along the way.",
   bioComplete: false,
   email: "",
@@ -17,8 +17,8 @@ const portfolio = {
   x: "https://x.com/",
   youtubeDescription: "Another space to share ideas.",
   portrait: "", // e.g. assets/images/portrait.jpg
-  portraitAlt: "Portrait of Bikramarka",
-  portraitCaption: "Bikramarka",
+  portraitAlt: "Portrait of Bikramarka S Choudhury",
+  portraitCaption: "Bikramarka S Choudhury",
   galleryNote: "Illustrative studies. Personal photographs to follow.",
   images: [
     { src: "assets/images/horizon.svg", alt: "Abstract landscape with layered hills and a pale sun", caption: "Quiet horizons", type: "Illustration" },
